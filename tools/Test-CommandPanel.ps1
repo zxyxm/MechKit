@@ -63,11 +63,11 @@ try {
  }
  if($groups.Controls[5].GetControlFromPosition(0,1).GetControlFromPosition(0,1).Text -match '材料') { throw 'Material label prefix remains' }
  $printInput=$groups.Controls.Find('printHoleIncrease',$true)[0]
- if($printInput.Value -ne 0.05) { throw 'Default print hole compensation must be 0.05 mm' }
- $printInput.Value=0.125
+ if($printInput.Value -ne 0.05d) { throw 'Default print hole compensation must be 0.05 mm' }
+ $printInput.Value=0.125d
  $t.GetMethod('Rebuild',[Reflection.BindingFlags]'Instance,NonPublic').Invoke($panel,@())
  if($groups.Controls.Count -ne $expectedCount) { throw 'Rebuild duplicated categories' }
- if($groups.Controls.Find('printHoleIncrease',$true)[0].Value -ne 0.125) { throw 'Rebuild reset custom hole compensation' }
+ if($groups.Controls.Find('printHoleIncrease',$true)[0].Value -ne 0.125d) { throw 'Rebuild reset custom hole compensation' }
  [Windows.Forms.Application]::DoEvents()
  if($PreviewPath) {
   $bmp=New-Object Drawing.Bitmap $form.Width,$form.Height

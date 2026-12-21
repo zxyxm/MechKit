@@ -1,768 +1,1014 @@
 {
-    "version":  "0.35.14.0",
-    "level":  "none",
-    "generatedAt":  "2026-10-14T19:03:06.2937026+08:00",
-    "compatibility":  {
-                          "addinGuid":  "A7F3C1E2-5B4D-4E8A-9C21-3D6F0B7A5E10",
-                          "progId":  "MechKit.Addin",
-                          "targetFramework":  "net48"
-                      },
-    "files":  [
-                  {
-                      "path":  "tools/Test-BomInlineEditing.ps1",
-                      "hash":  "0815C5B136B1FECC2ACF84A12E8F577B3DB813F75344AC8554E11DCB959AC80F",
-                      "bytes":  2979,
-                      "lines":  46
-                  },
-                  {
-                      "path":  ".gitignore",
-                      "hash":  "32D104457B001404479C57F2D58E8EE2AD79F4DFF21A10B659C5DB80C2C1E6BA",
-                      "bytes":  89,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "MechKit.sln",
-                      "hash":  "F432EDA8DC4FA677279A23212B69EE7D9BE9CFCFEDB8DBF5FC0E8AC13147992A",
-                      "bytes":  1937,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "README.md",
-                      "hash":  "B4DFC021AA3171BC9D5A96CC2AA68A98253719F1541BE6A54B897DA4EDA1CDF9",
-                      "bytes":  33418,
-                      "lines":  387
-                  },
-                  {
-                      "path":  "VERSIONING.md",
-                      "hash":  "B68727C49F66E1025C443A0C59960E74258FACCB129A2AEAFCB50009D0585D34",
-                      "bytes":  868,
-                      "lines":  23
-                  },
-                  {
-                      "path":  "block-solidworks-network.ps1",
-                      "hash":  "423B1F87EFFD7237829968901BE6F64984208084C9AF769772C5D8E71E0AE341",
-                      "bytes":  4969,
-                      "lines":  119
-                  },
-                  {
-                      "path":  "build-dist.ps1",
-                      "hash":  "B654D6842BFB82549E61FE3E5744779F801B6134EE2CB1E4EB5F1FD95DE8A48D",
-                      "bytes":  10181,
-                      "lines":  235
-                  },
-                  {
-                      "path":  "build.ps1",
-                      "hash":  "BB40FEB24D3DD4DF047C65366E4E7E34560707D7F2F63D4714D326CCEE662BE4",
-                      "bytes":  6021,
-                      "lines":  183
-                  },
-                  {
-                      "path":  "docs/feature-audit-2026-10-14.md",
-                      "hash":  "95F912812838BFA2C55EDC5B2AB0FBBA5C3B52732A73EBE6255625F93F6DA85B",
-                      "bytes":  6290,
-                      "lines":  64
-                  },
-                  {
-                      "path":  "docs/quick-parts-library.md",
-                      "hash":  "8E9C4EE3A1705DAE1A9D74561C1D269DF1D15FEA06FA6186E15A5FCFA9E770BF",
-                      "bytes":  1942,
-                      "lines":  16
-                  },
-                  {
-                      "path":  "installer/MechKitSetup/AddinRegistrar.cs",
-                      "hash":  "8E95FD6DCA8A121ACE66947EF302DB07056EF230B6456232E59E42F25225AE87",
-                      "bytes":  14313,
-                      "lines":  344
-                  },
-                  {
-                      "path":  "installer/MechKitSetup/MechKitSetup.csproj",
-                      "hash":  "FE79DBF0A7E6B6FB0A7CE833082B02D3D6E7D5E859BD08AA43EA6567300899A8",
-                      "bytes":  1063,
-                      "lines":  25
-                  },
-                  {
-                      "path":  "installer/MechKitSetup/Program.cs",
-                      "hash":  "C065BCD3D6CF8BA733A37EDF92FE550C6B08B851E1454B7C1E69A1873A2A8835",
-                      "bytes":  5692,
-                      "lines":  157
-                  },
-                  {
-                      "path":  "installer/MechKitSetup/SetupForm.cs",
-                      "hash":  "A76744B9E44F76F9527C0F84DFBB2EA8409989DC1C644143DF34ADFEBCBE72BB",
-                      "bytes":  12577,
-                      "lines":  329
-                  },
-                  {
-                      "path":  "installer/MechKitSetup/app.manifest",
-                      "hash":  "EF9FD6306BC48893E0A676E94BDE0302503935A371DC19E7AF24B0AB7E514A8C",
-                      "bytes":  780,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "installer/dist-manifest.json",
-                      "hash":  "B52E01CF2CE7ACDBBDFA9683A72C0E026E433C00D806359B110D36A691279217",
-                      "bytes":  444,
-                      "lines":  13
-                  },
-                  {
-                      "path":  "installer/dist/config-template.ini",
-                      "hash":  "25049736FD9994D876A9B083646925E961ED897C898729BA13D38D52C6E1D414",
-                      "bytes":  338,
-                      "lines":  6
-                  },
-                  {
-                      "path":  "installer/dist/package-readme-template.txt",
-                      "hash":  "E8573E20F624B2F8C410CCB40594DFF9318ABF1331BB58987EFD124430727BA0",
-                      "bytes":  4406,
-                      "lines":  91
-                  },
-                  {
-                      "path":  "installer/dist/readme-template.txt",
-                      "hash":  "CF373B902827D8C3DF971489DEB21E4B83AAF0C89A1B587143E8CE00B884FA8A",
-                      "bytes":  6045,
-                      "lines":  105
-                  },
-                  {
-                      "path":  "src/MechKit/AddinConstants.cs",
-                      "hash":  "59398F75A4881FCE4159ACD32097C4E0DFE190AC4CD37D0C6BB35EE608BFBDE4",
-                      "bytes":  5823,
-                      "lines":  111
-                  },
-                  {
-                      "path":  "src/MechKit/Core/AddinSettings.cs",
-                      "hash":  "4C0427BAD47D127058FE38C53EA84CCC76556B9920DCBBCDB2E8CE0932ABB082",
-                      "bytes":  43048,
-                      "lines":  1053
-                  },
-                  {
-                      "path":  "src/MechKit/Core/AppPaths.cs",
-                      "hash":  "BFD5D520341DE69A5A63A676276FC0AC5C54DFF4068EE2707307EB3BA7794A75",
-                      "bytes":  971,
-                      "lines":  35
-                  },
-                  {
-                      "path":  "src/MechKit/Core/IconResources.cs",
-                      "hash":  "89A3125B30C81DF8B293A6DCE3DA93A1A02440BBEB99A6E886690D8D5D253361",
-                      "bytes":  3960,
-                      "lines":  118
-                  },
-                  {
-                      "path":  "src/MechKit/Core/Log.cs",
-                      "hash":  "0E1B5F6C4D932C9EEA554412842C7B0E8E2760C36236F79EB3593D0055DDA1B9",
-                      "bytes":  2229,
-                      "lines":  82
-                  },
-                  {
-                      "path":  "src/MechKit/Core/NamingOptionsFactory.cs",
-                      "hash":  "5A322F151A21EF7D696E2A596EE25FCFA7F43632129EBF40F6041616BA0E7895",
-                      "bytes":  17057,
-                      "lines":  427
-                  },
-                  {
-                      "path":  "src/MechKit/Core/PartCategory.cs",
-                      "hash":  "AEDCF321ADA97790E38333D8F0976F7F44918492477D186D6E6FC885D4963D6C",
-                      "bytes":  2114,
-                      "lines":  39
-                  },
-                  {
-                      "path":  "src/MechKit/Core/PartNaming.cs",
-                      "hash":  "DBEE80DF3B730C02654FAAB81B59800632E31CFE5FB3F5BC92D915FBF11DEB0D",
-                      "bytes":  41162,
-                      "lines":  1039
-                  },
-                  {
-                      "path":  "src/MechKit/Core/QuickPartsLibrary.cs",
-                      "hash":  "7864085FAC59D5735DB692C845C07913A7F3EEEEA574732A435E80D991FC2F88",
-                      "bytes":  5572,
-                      "lines":  105
-                  },
-                  {
-                      "path":  "src/MechKit/Core/SettingsTransfer.cs",
-                      "hash":  "3B8FDE9FC0F4E5AD815ECC31671A30153502C17E43828E98FA1A8893B68455B3",
-                      "bytes":  7843,
-                      "lines":  218
-                  },
-                  {
-                      "path":  "src/MechKit/Core/SwFolders.cs",
-                      "hash":  "3579198BE56BD7A07B9DE67CEBA58BEBCF1350EE8E4A68BA9CC23A2B28B34DED",
-                      "bytes":  5516,
-                      "lines":  149
-                  },
-                  {
-                      "path":  "src/MechKit/Core/SwUtils.cs",
-                      "hash":  "B098F059304CBA474CAB2BBBAD007997E05A61D2384D86D2FBA9495DA5E66878",
-                      "bytes":  4528,
-                      "lines":  154
-                  },
-                  {
-                      "path":  "src/MechKit/Core/SwWindow.cs",
-                      "hash":  "54DF8927BE17ED6C95C325389F2FD1C9422EB923125D7B99792245E9C5E7143A",
-                      "bytes":  465,
-                      "lines":  21
-                  },
-                  {
-                      "path":  "src/MechKit/Core/VendorKeywords.cs",
-                      "hash":  "E4A9ECEA0E8AA9FBA3CF9EF8BD5C646C95C35BA38DAAE24C1DD7DEFED9EB7914",
-                      "bytes":  2326,
-                      "lines":  64
-                  },
-                  {
-                      "path":  "src/MechKit/Core/WeldmentLibrary.cs",
-                      "hash":  "2BB7CE59DD3B1C7F9BC6A07A373F8C3B5E89DD04784545AF3260CE8A86A89492",
-                      "bytes":  5193,
-                      "lines":  141
-                  },
-                  {
-                      "path":  "src/MechKit/Features/BomExcelExporter.cs",
-                      "hash":  "AE84AACC35F5E97267EA96399450E674BCF399A32A4E67442AB738D7080B3223",
-                      "bytes":  15002,
-                      "lines":  245
-                  },
-                  {
-                      "path":  "src/MechKit/Features/CustomProperty.cs",
-                      "hash":  "C5094D714E72050FC696C7289B634D3AF6EBE005F6846348D6A99E7A60F50E48",
-                      "bytes":  4172,
-                      "lines":  126
-                  },
-                  {
-                      "path":  "src/MechKit/Features/ExportService.cs",
-                      "hash":  "A7C071FAE21604CD5719996E5AD137DC8036BDDC5B33ADD13D80E964F64D6147",
-                      "bytes":  20759,
-                      "lines":  595
-                  },
-                  {
-                      "path":  "src/MechKit/Features/LaserDxfService.cs",
-                      "hash":  "6AC70BBE0AF1A68EA8F9A6502021CEC957817BC54F4C615BA5D988A8A81976FF",
-                      "bytes":  2397,
-                      "lines":  48
-                  },
-                  {
-                      "path":  "src/MechKit/Features/MachiningDrawingBuilder.cs",
-                      "hash":  "E5DC6C308EF07A0FE410A3652C703422D6491D821754507BEA74985BF40163BB",
-                      "bytes":  14620,
-                      "lines":  230
-                  },
-                  {
-                      "path":  "src/MechKit/Features/PartListService.cs",
-                      "hash":  "0763D87F8368F03B5794E3A9B76950587E32E58E6AD04C468D656EC0EDBA37DB",
-                      "bytes":  114669,
-                      "lines":  2591
-                  },
-                  {
-                      "path":  "src/MechKit/Features/PlateDrawingService.cs",
-                      "hash":  "6AD2A57F902AD522F55196804ED5A47A9297E2343779A6B77D6F225FC2CC998D",
-                      "bytes":  38808,
-                      "lines":  637
-                  },
-                  {
-                      "path":  "src/MechKit/Features/PlateGeometry.cs",
-                      "hash":  "57ABD4292F3938AA8A4F7A874FD6640935DC490EA0CBF03E6311FE092D84356F",
-                      "bytes":  7514,
-                      "lines":  139
-                  },
-                  {
-                      "path":  "src/MechKit/Features/PropertyService.cs",
-                      "hash":  "2819B34404581650358D2A7193BF52DF250A8B5CB90732B610BB3F0D4C7D3A9E",
-                      "bytes":  11239,
-                      "lines":  332
-                  },
-                  {
-                      "path":  "src/MechKit/Features/PurchaseLinkService.cs",
-                      "hash":  "463B4CD8FCDAEAA8C36642E441B3F5718667910CD938CFE8345BDB36727B2ED3",
-                      "bytes":  3921,
-                      "lines":  75
-                  },
-                  {
-                      "path":  "src/MechKit/Features/QuickAnnotationService.cs",
-                      "hash":  "AAF857136ECBF2329466A0116EAE4CE8F5CBCD7161FC6F3F568EA159F0E7934D",
-                      "bytes":  20477,
-                      "lines":  338
-                  },
-                  {
-                      "path":  "src/MechKit/IAddinHost.cs",
-                      "hash":  "F1D9429053CACE54BDBB8B35A9AE32B4FD8295344D91668B3310E6C118674409",
-                      "bytes":  2363,
-                      "lines":  62
-                  },
-                  {
-                      "path":  "src/MechKit/MechKit.csproj",
-                      "hash":  "366F4EFCB1FC1EF8AE3A4D89DA00BF29522B5C4AA66196BFB10F660A6974EF49",
-                      "bytes":  1991,
-                      "lines":  48
-                  },
-                  {
-                      "path":  "src/MechKit/MechKitAddin.cs",
-                      "hash":  "38268FC91F10AAF3178D9929262819031C00621CE2917A80E37FA8168586E053",
-                      "bytes":  105165,
-                      "lines":  2677
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/drawings/plate-a3-third-angle.drwdot",
-                      "hash":  "E6EC7257ECE5D0C82F22239E07E76EFACD51DE574E2916D418B224D7F7F4A999",
-                      "bytes":  96487,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/main128.png",
-                      "hash":  "B59733AA9F3E8F856BFD30ADD6A26E8240C9EF3E488DF3A801F7ACCB593328FE",
-                      "bytes":  2246,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/main20.png",
-                      "hash":  "3F682707DF7BB0E12ABD19D5C646E922800F29D657A855CEB81AFB911083211F",
-                      "bytes":  468,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/main32.png",
-                      "hash":  "223E99BA988EC40612D3FCA965787942F2BA183B523BFA5C43769188DC26E299",
-                      "bytes":  669,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/main40.png",
-                      "hash":  "D7E0FFA5209285D2EFB2C96F1568582C247D2A9668544D267485C4120E5D6965",
-                      "bytes":  800,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/main64.png",
-                      "hash":  "BBC4642732734620A1AFD2092B76CFD37D084377D028749AA45F3ED6E3631D1D",
-                      "bytes":  1239,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/main96.png",
-                      "hash":  "6E68F72E02722638D64AD4E849E82BD0C32EB9CCC684A6E2845F2082273B95A9",
-                      "bytes":  1646,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/strip128.png",
-                      "hash":  "9A7CADB3BBD7C2EA7074E7D335089A316678C286EF07F0DB8B7B9C7DAEDABF52",
-                      "bytes":  35265,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/strip20.png",
-                      "hash":  "7411B17DFA971417F56DF85A1F0D9851E2A8508D41DAA32E494A8D510548E065",
-                      "bytes":  3895,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/strip32.png",
-                      "hash":  "0544E2E260646A4F022ED21ED778EBB399A5892C3DEA0F78281DB3B99315AB89",
-                      "bytes":  6321,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/strip40.png",
-                      "hash":  "48419F6A505EBD210210A47BA689205AB19498E69793BB54BE882D99FCBE8983",
-                      "bytes":  8348,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/strip64.png",
-                      "hash":  "48AC7B12366B03F087AF3D057F7CC5AF456C23DC7DE7108D819A11C2E4539A0D",
-                      "bytes":  14612,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/strip96.png",
-                      "hash":  "3467E07C84DA85BC309EAB937A77B8CE0E175123542E66B345FA8AB0ADC487A2",
-                      "bytes":  24813,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/Resources/icons/taskpane.png",
-                      "hash":  "3F682707DF7BB0E12ABD19D5C646E922800F29D657A855CEB81AFB911083211F",
-                      "bytes":  468,
-                      "lines":  0
-                  },
-                  {
-                      "path":  "src/MechKit/UI/AboutForm.cs",
-                      "hash":  "AB2EB282C73850A69EEFE7ADF864A2D53DCA631027F05C4110ECC544420FCE64",
-                      "bytes":  5757,
-                      "lines":  151
-                  },
-                  {
-                      "path":  "src/MechKit/UI/BatchExportForm.cs",
-                      "hash":  "955395554B624414F0AE991667FFF54D5BAD66C8754891A0D88A9E7CDCF02D18",
-                      "bytes":  38078,
-                      "lines":  943
-                  },
-                  {
-                      "path":  "src/MechKit/UI/BomColumnFilterForm.cs",
-                      "hash":  "7CC777AD744CA2BDE593BDB3FA152C2BFF0FBDAE19089456DB8014FFF3059519",
-                      "bytes":  2847,
-                      "lines":  50
-                  },
-                  {
-                      "path":  "src/MechKit/UI/CategoryRulesPanel.cs",
-                      "hash":  "9900E815E26A30EB4C0C3CDDE33EFEC69EF7E95ED7F60D271CD60807B55BF8D6",
-                      "bytes":  8897,
-                      "lines":  116
-                  },
-                  {
-                      "path":  "src/MechKit/UI/CommandPanel.cs",
-                      "hash":  "12DDBF288EFB24521661DDAE75AA42BDCF9026458E141FFEDF286BFCBBB3A7BE",
-                      "bytes":  10037,
-                      "lines":  161
-                  },
-                  {
-                      "path":  "src/MechKit/UI/ModelPreviewCache.cs",
-                      "hash":  "0FCC145BA82A72E38931C24BF2A4DA59978E02F16549A0C07ED40C563A68DB2F",
-                      "bytes":  1550,
-                      "lines":  36
-                  },
-                  {
-                      "path":  "src/MechKit/UI/ModelPreviewPopup.cs",
-                      "hash":  "7E2B9890ECA5893AC7A26C9658F65C6230F54132EEA3AD0AB9D9C1D4088E0C19",
-                      "bytes":  2789,
-                      "lines":  56
-                  },
-                  {
-                      "path":  "src/MechKit/UI/NamingRuleForm.cs",
-                      "hash":  "F792E74B267F7BC92E7AC7ACF104FC8A1A4AF0887CB74065FC89BF5F2711467E",
-                      "bytes":  82494,
-                      "lines":  1883
-                  },
-                  {
-                      "path":  "src/MechKit/UI/PartListForm.cs",
-                      "hash":  "16DF69D03DE30A17E843FA11027C05F09E1D554DC7B038F463C35D5BF5770031",
-                      "bytes":  123804,
-                      "lines":  2675
-                  },
-                  {
-                      "path":  "src/MechKit/UI/PartsLibraryPanel.cs",
-                      "hash":  "C7B050406D9E61B2BFDA32D88A3C1F1DFC675116D79505FAC29473D41CF42699",
-                      "bytes":  16994,
-                      "lines":  302
-                  },
-                  {
-                      "path":  "src/MechKit/UI/PlateDrawingForm.cs",
-                      "hash":  "73B7D64C7FDBF548287744AC344CF37589BEFB14003AA04255569B711E5389D2",
-                      "bytes":  5302,
-                      "lines":  89
-                  },
-                  {
-                      "path":  "src/MechKit/UI/PropertyToolForm.cs",
-                      "hash":  "1E1001C6EF97B4D20BFF7AB8321734896CE2F8BECFD36BDD002EFF428648FCD0",
-                      "bytes":  18996,
-                      "lines":  509
-                  },
-                  {
-                      "path":  "src/MechKit/UI/QuickAnnotationForm.cs",
-                      "hash":  "C641AE02AB27976A133BEE4101A2E8736C779026F3B0ADD95D016A5FEEE71BD4",
-                      "bytes":  16913,
-                      "lines":  276
-                  },
-                  {
-                      "path":  "src/MechKit/UI/SettingsForm.cs",
-                      "hash":  "AADB560AFE9A38AB701067A90FC35E945F642A3C1FD9632092D69508B02FE503",
-                      "bytes":  59106,
-                      "lines":  1325
-                  },
-                  {
-                      "path":  "src/MechKit/UI/TaskPaneControl.cs",
-                      "hash":  "65CD036DB35CCCA7E89ADF89580816CBD485B4601944D1D6CDC1D6507E65781B",
-                      "bytes":  31114,
-                      "lines":  803
-                  },
-                  {
-                      "path":  "src/MechKit/UI/Theme.cs",
-                      "hash":  "0791D4D041D3EE26F209CB14B4A21DCF60C4A09431B3943CF5437D72D1F35D79",
-                      "bytes":  6997,
-                      "lines":  184
-                  },
-                  {
-                      "path":  "src/MechKit/UI/WindowLayout.cs",
-                      "hash":  "E7506C08B81008D9037C20E7629DD1B5E301E9EEEC12833CA57B3D7A20651ED2",
-                      "bytes":  32976,
-                      "lines":  731
-                  },
-                  {
-                      "path":  "tools/DocInspector/DocInspector.csproj",
-                      "hash":  "4F5935EB73C0762C5483798DA3AD222FC5679D9F4CDB95E627B13012884C5FA4",
-                      "bytes":  1522,
-                      "lines":  38
-                  },
-                  {
-                      "path":  "tools/DocInspector/Program.cs",
-                      "hash":  "E12226CF3D8A3C62356B1232B00B68D165E84A1D1AFEB37DF609B2AF9E01EF4C",
-                      "bytes":  21217,
-                      "lines":  559
-                  },
-                  {
-                      "path":  "tools/Enable-FusionLog.ps1",
-                      "hash":  "C90423F80108360AAB5F0D6EF8721FE93F74C4CAB627B07112B231DAE98DB422",
-                      "bytes":  2097,
-                      "lines":  56
-                  },
-                  {
-                      "path":  "tools/Generate-Icons.ps1",
-                      "hash":  "BA37A93D8BA8826A902FFEB98D840B72B5FB4503E17ECEBA0C6BB5D9A3CBCE30",
-                      "bytes":  20223,
-                      "lines":  503
-                  },
-                  {
-                      "path":  "tools/Install-Addin.ps1",
-                      "hash":  "B301985AA751EE98EC1ECD83FE1956623242E424FD569740DC8FA6B7C4FD6245",
-                      "bytes":  14452,
-                      "lines":  371
-                  },
-                  {
-                      "path":  "tools/Measure-PreviewActivity.ps1",
-                      "hash":  "13BC096CA3ECCF15CAC2EC481C4D08ECC946037C604446B5EA75C71F7D631CB2",
-                      "bytes":  3363,
-                      "lines":  47
-                  },
-                  {
-                      "path":  "tools/MechKitHarness/FakeHost.cs",
-                      "hash":  "C4D52FDF91B56272020C825425EEBA3C26DF441EE2CDAB113FDFCBF6D8476871",
-                      "bytes":  4452,
-                      "lines":  140
-                  },
-                  {
-                      "path":  "tools/MechKitHarness/MechKitHarness.csproj",
-                      "hash":  "52DABA9F836D56BBC50FF3809D4EA29215A2C74CAAC6A13676D9AC463C5EC59A",
-                      "bytes":  1574,
-                      "lines":  39
-                  },
-                  {
-                      "path":  "tools/MechKitHarness/Program.cs",
-                      "hash":  "456D1CEE7DEF910F7EFA1E27673DFF774FCF5294D65E5DC977AD6DB850C5DFB4",
-                      "bytes":  20087,
-                      "lines":  516
-                  },
-                  {
-                      "path":  "tools/MechKitHarness/TabPreviewForm.cs",
-                      "hash":  "E8AEDEEAA2BEA21B93D08667F1D64575C405326190C6369AFA2ACC08CC278E58",
-                      "bytes":  21832,
-                      "lines":  547
-                  },
-                  {
-                      "path":  "tools/Probe-ComActivation.ps1",
-                      "hash":  "C5590DE42E4597B2A9874F16826BDB1E99EDD6BB8C7F70394324CA8996B4D893",
-                      "bytes":  4043,
-                      "lines":  106
-                  },
-                  {
-                      "path":  "tools/Test-Addin.ps1",
-                      "hash":  "F8D2AE6A7FA7198A95F86E265EC5917BCD70FCE8618EF8C4104F8162B25AB9C1",
-                      "bytes":  8889,
-                      "lines":  229
-                  },
-                  {
-                      "path":  "tools/Test-BatchExport.ps1",
-                      "hash":  "22A737C0405B8925378392424CC9600F9D66BFA0C8B0A3F8463C668373673522",
-                      "bytes":  5926,
-                      "lines":  97
-                  },
-                  {
-                      "path":  "tools/Test-BomColumnFilters.ps1",
-                      "hash":  "B91E0C314057FBCF79FC570B5B903C205972E278B25378E5E99D08CDA8A9986F",
-                      "bytes":  3321,
-                      "lines":  53
-                  },
-                  {
-                      "path":  "tools/Test-BomExcel.ps1",
-                      "hash":  "D91CA9ED4EE64AFE1734D31F529D43D84E806758F6794FCBB6A45F6556148298",
-                      "bytes":  4875,
-                      "lines":  77
-                  },
-                  {
-                      "path":  "tools/Test-BomIntegration.ps1",
-                      "hash":  "91F4760FA50CE9B29A988260046B65E70A6EFDE20B4432147555F6E4201D71DB",
-                      "bytes":  15838,
-                      "lines":  325
-                  },
-                  {
-                      "path":  "tools/Test-BomMerge.ps1",
-                      "hash":  "38AD610BBD1C6AADAB580EF0AE4E8A0BA1DB3B35177CBD5AA6F579F043E8FD3F",
-                      "bytes":  3834,
-                      "lines":  56
-                  },
-                  {
-                      "path":  "tools/Test-BomPreview.ps1",
-                      "hash":  "A455B9FD38932A1795999A3C71E6418913F799F7890FAC6C777A1084A5A9A9A5",
-                      "bytes":  1877,
-                      "lines":  31
-                  },
-                  {
-                      "path":  "tools/Test-BomRename.ps1",
-                      "hash":  "6D41C2244DDB181494FC0D2592DFA22E5BDEA5A628579739C0F4F4F7A1B966EA",
-                      "bytes":  476,
-                      "lines":  6
-                  },
-                  {
-                      "path":  "tools/Test-BomSearch.ps1",
-                      "hash":  "B4D1C4B434CA12C746C8ADC6215B099D65D458EAACD00FF56FDAFE27D4A1BC58",
-                      "bytes":  2822,
-                      "lines":  46
-                  },
-                  {
-                      "path":  "tools/Test-BomWorkspace.ps1",
-                      "hash":  "5E380C3D96B48038435080CD63A6B5C48620136F12E9A61139A1411B76A128C3",
-                      "bytes":  2619,
-                      "lines":  39
-                  },
-                  {
-                      "path":  "tools/Test-Categories.ps1",
-                      "hash":  "B0D452384065426E17BEA6F514FBE084BD8F2D72D14AE36BF723E1219AEAEB85",
-                      "bytes":  4410,
-                      "lines":  61
-                  },
-                  {
-                      "path":  "tools/Test-CommandPanel.ps1",
-                      "hash":  "5AA3B5EF462B363480B1F951F3C6E622ECE8DF3178455B4D798EED482404C1E0",
-                      "bytes":  2798,
-                      "lines":  47
-                  },
-                  {
-                      "path":  "tools/Test-DesignTreeLayout.ps1",
-                      "hash":  "5A655160D958F615BDF4280E90868F60E1A5A2F33FD540809372C2DEBEC24203",
-                      "bytes":  15923,
-                      "lines":  221
-                  },
-                  {
-                      "path":  "tools/Test-DrawingToleranceLive.ps1",
-                      "hash":  "104EB8582E79ED5E7D311126B581A20CDC57A2B7FD8A7A2A6DF2A5A21E3E65DC",
-                      "bytes":  3520,
-                      "lines":  47
-                  },
-                  {
-                      "path":  "tools/Test-ExportSecondField.ps1",
-                      "hash":  "A234C5F3E19EB734E82208FB6C49118682C515B8C2554C9615598E799732C30F",
-                      "bytes":  3784,
-                      "lines":  59
-                  },
-                  {
-                      "path":  "tools/Test-FieldCards.ps1",
-                      "hash":  "FAC749E0B300CAF28E3E017CD38298589CA42A2F590D9C3B7D084E0D9410C20A",
-                      "bytes":  1959,
-                      "lines":  39
-                  },
-                  {
-                      "path":  "tools/Test-HoleAnnotationLive.ps1",
-                      "hash":  "3AB534A54F8A84B5D219CF31A5B7258489053640E0062BC18BE1DA7FFB0CA5AD",
-                      "bytes":  4691,
-                      "lines":  59
-                  },
-                  {
-                      "path":  "tools/Test-LaserDxf.ps1",
-                      "hash":  "377BAD9F038BB454057BC7D48DFE4131D9FEC7C70558D1DEBF5D181538B703F4",
-                      "bytes":  1866,
-                      "lines":  21
-                  },
-                  {
-                      "path":  "tools/Test-MachiningDrawing.ps1",
-                      "hash":  "A4DE1044A2ED405D78CDE39DEBF7FC9BA6AE0A3144E51560E356EF987FAFE039",
-                      "bytes":  1544,
-                      "lines":  26
-                  },
-                  {
-                      "path":  "tools/Test-ModelPreviewCache.ps1",
-                      "hash":  "8465F82EBED84FC43E6931DA90983325D87FCAACD4FFDE45686D1CCB0C0F6C06",
-                      "bytes":  1707,
-                      "lines":  30
-                  },
-                  {
-                      "path":  "tools/Test-ModelPreviewPopup.ps1",
-                      "hash":  "42C71947F6DE947B2462F5E8EB9C1A1C4995B30BF8875D42B5B00863059016FD",
-                      "bytes":  2230,
-                      "lines":  43
-                  },
-                  {
-                      "path":  "tools/Test-Naming.ps1",
-                      "hash":  "318D37F8AC2CCC5B0714A89BE0E398CD324655709311251EDFFD7C5604EA45B5",
-                      "bytes":  19577,
-                      "lines":  415
-                  },
-                  {
-                      "path":  "tools/Test-PartsLibrary.ps1",
-                      "hash":  "6936CA4310DFEB395D5412CDFAAB347B22A6D7247C5110D30D3CB3EF8DD2C042",
-                      "bytes":  3509,
-                      "lines":  59
-                  },
-                  {
-                      "path":  "tools/Test-PlateDrawing.ps1",
-                      "hash":  "1BD15BB55F181181959009945431E8450C377E4336A57CBCCE66DE0E98A091E8",
-                      "bytes":  3183,
-                      "lines":  43
-                  },
-                  {
-                      "path":  "tools/Test-PurchaseLinkLive.ps1",
-                      "hash":  "6DBEDFFD07313A64B5F22403D47B2BBA3FF7D4A3AD157EEB7074E6B95AE75293",
-                      "bytes":  3970,
-                      "lines":  55
-                  },
-                  {
-                      "path":  "tools/Test-QuickAnnotation.ps1",
-                      "hash":  "1E75BCE9BFB8563AF9CFCAA966D6A75C5F283F96802F6BD341179D568ACEB779",
-                      "bytes":  7955,
-                      "lines":  121
-                  },
-                  {
-                      "path":  "tools/Test-SettingsLayout.ps1",
-                      "hash":  "4DA0DB09054860A50154674CA1C2595D515AA2699FCC9AE5ACD8EF09B73EDF8F",
-                      "bytes":  1351,
-                      "lines":  19
-                  },
-                  {
-                      "path":  "tools/Test-WindowLowering.ps1",
-                      "hash":  "A13527836A66D30E2663E27148552035B7D1CCBE617481328E0FD9714D209AEB",
-                      "bytes":  3225,
-                      "lines":  49
-                  },
-                  {
-                      "path":  "tools/Test-WindowShortcuts.ps1",
-                      "hash":  "0D47F799E47E05FBAA9949F8755BF5D2EC948B2966BBA3C0D31EC5B6863BC746",
-                      "bytes":  2713,
-                      "lines":  53
-                  },
-                  {
-                      "path":  "tools/Uninstall-Addin.ps1",
-                      "hash":  "68057F6EB3E440358BD438FB54DDE0F9A9CDA750ED61EED3222B4B552CE39D47",
-                      "bytes":  3790,
-                      "lines":  103
-                  },
-                  {
-                      "path":  "tools/Update-Version.ps1",
-                      "hash":  "090757FDA8D501EF8E13BE2A7DF025C2575D8E515480775E9183BB93D18E4AB0",
-                      "bytes":  7555,
-                      "lines":  168
-                  },
-                  {
-                      "path":  "tools/testdata/BomRenameChecks.cs",
-                      "hash":  "CB73A92B24AE79044DAECBE3B4B07927F0896CFAC8C1FC6F02BB0378750D976D",
-                      "bytes":  6539,
-                      "lines":  109
-                  },
-                  {
-                      "path":  "tools/testdata/MachiningDrawingLiveTest.cs",
-                      "hash":  "7A1D81E5820C9FEED6EEFCBD4C4187307685BB808440BF338CD54413C2B486AC",
-                      "bytes":  5116,
-                      "lines":  88
-                  },
-                  {
-                      "path":  "tools/testdata/PlateDrawingLiveTest.cs",
-                      "hash":  "65E028DFCA516BBD7706A4174B7CE0F50450308E144006D146A030286CD0BF0C",
-                      "bytes":  14220,
-                      "lines":  232
-                  },
-                  {
-                      "path":  "tools/testdata/bom-integration.json",
-                      "hash":  "A42503675173D3F49BDD8DD43FF9F5CE31E80A822DD1E12AD5C9A9697E0BD3C8",
-                      "bytes":  4073,
-                      "lines":  174
-                  },
-                  {
-                      "path":  "tools/testdata/naming-cases.json",
-                      "hash":  "FED36AD1C00D7CD889DD6EC3C402409B327805FD5261F049A292820A38131BD9",
-                      "bytes":  13266,
-                      "lines":  428
-                  }
-              ]
+  "version": "0.36.0.0",
+  "level": "none",
+  "generatedAt": "2026-12-22T00:20:01.3758304+08:00",
+  "compatibility": {
+    "addinGuid": "A7F3C1E2-5B4D-4E8A-9C21-3D6F0B7A5E10",
+    "progId": "MechKit.Addin",
+    "targetFramework": "net48"
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "hash": "32D104457B001404479C57F2D58E8EE2AD79F4DFF21A10B659C5DB80C2C1E6BA",
+      "bytes": 89,
+      "lines": 0
+    },
+    {
+      "path": "MechKit.sln",
+      "hash": "F432EDA8DC4FA677279A23212B69EE7D9BE9CFCFEDB8DBF5FC0E8AC13147992A",
+      "bytes": 1937,
+      "lines": 0
+    },
+    {
+      "path": "README.md",
+      "hash": "532B641AF7C93C6F54155773972EBA3FAA2B92DA713365679B1430F936C5E7D1",
+      "bytes": 49688,
+      "lines": 469
+    },
+    {
+      "path": "VERSIONING.md",
+      "hash": "B68727C49F66E1025C443A0C59960E74258FACCB129A2AEAFCB50009D0585D34",
+      "bytes": 868,
+      "lines": 23
+    },
+    {
+      "path": "assets/README.md",
+      "hash": "0B2B32B217DD155FFD5160603558C37C4DA45CB5DFB99A4F30223EC59274930F",
+      "bytes": 593,
+      "lines": 7
+    },
+    {
+      "path": "block-solidworks-network.ps1",
+      "hash": "423B1F87EFFD7237829968901BE6F64984208084C9AF769772C5D8E71E0AE341",
+      "bytes": 4969,
+      "lines": 119
+    },
+    {
+      "path": "build-dist.ps1",
+      "hash": "B654D6842BFB82549E61FE3E5744779F801B6134EE2CB1E4EB5F1FD95DE8A48D",
+      "bytes": 10181,
+      "lines": 235
+    },
+    {
+      "path": "build.ps1",
+      "hash": "BB40FEB24D3DD4DF047C65366E4E7E34560707D7F2F63D4714D326CCEE662BE4",
+      "bytes": 6021,
+      "lines": 183
+    },
+    {
+      "path": "docs/feature-audit-2026-10-14.md",
+      "hash": "95F912812838BFA2C55EDC5B2AB0FBBA5C3B52732A73EBE6255625F93F6DA85B",
+      "bytes": 6290,
+      "lines": 64
+    },
+    {
+      "path": "docs/quick-parts-library.md",
+      "hash": "8E9C4EE3A1705DAE1A9D74561C1D269DF1D15FEA06FA6186E15A5FCFA9E770BF",
+      "bytes": 1942,
+      "lines": 16
+    },
+    {
+      "path": "installer/MechKitSetup/AddinRegistrar.cs",
+      "hash": "8E95FD6DCA8A121ACE66947EF302DB07056EF230B6456232E59E42F25225AE87",
+      "bytes": 14313,
+      "lines": 344
+    },
+    {
+      "path": "installer/MechKitSetup/MechKitSetup.csproj",
+      "hash": "3829766C3831EDEF386B6347983CCB5CB23C951C4C635B79A3400980ACBAFB97",
+      "bytes": 1062,
+      "lines": 25
+    },
+    {
+      "path": "installer/MechKitSetup/Program.cs",
+      "hash": "C065BCD3D6CF8BA733A37EDF92FE550C6B08B851E1454B7C1E69A1873A2A8835",
+      "bytes": 5692,
+      "lines": 157
+    },
+    {
+      "path": "installer/MechKitSetup/SetupForm.cs",
+      "hash": "A76744B9E44F76F9527C0F84DFBB2EA8409989DC1C644143DF34ADFEBCBE72BB",
+      "bytes": 12577,
+      "lines": 329
+    },
+    {
+      "path": "installer/MechKitSetup/app.manifest",
+      "hash": "EF9FD6306BC48893E0A676E94BDE0302503935A371DC19E7AF24B0AB7E514A8C",
+      "bytes": 780,
+      "lines": 0
+    },
+    {
+      "path": "installer/dist-manifest.json",
+      "hash": "B52E01CF2CE7ACDBBDFA9683A72C0E026E433C00D806359B110D36A691279217",
+      "bytes": 444,
+      "lines": 13
+    },
+    {
+      "path": "installer/dist/config-template.ini",
+      "hash": "25049736FD9994D876A9B083646925E961ED897C898729BA13D38D52C6E1D414",
+      "bytes": 338,
+      "lines": 6
+    },
+    {
+      "path": "installer/dist/package-readme-template.txt",
+      "hash": "E8573E20F624B2F8C410CCB40594DFF9318ABF1331BB58987EFD124430727BA0",
+      "bytes": 4406,
+      "lines": 91
+    },
+    {
+      "path": "installer/dist/readme-template.txt",
+      "hash": "CF373B902827D8C3DF971489DEB21E4B83AAF0C89A1B587143E8CE00B884FA8A",
+      "bytes": 6045,
+      "lines": 105
+    },
+    {
+      "path": "src/MechKit/AddinConstants.cs",
+      "hash": "DFD13BBC9212129E51FAC98AE6BE93378939854380B76EBC0B0115CB174FB89E",
+      "bytes": 6177,
+      "lines": 117
+    },
+    {
+      "path": "src/MechKit/Core/AddinSettings.cs",
+      "hash": "4C0427BAD47D127058FE38C53EA84CCC76556B9920DCBBCDB2E8CE0932ABB082",
+      "bytes": 43048,
+      "lines": 1053
+    },
+    {
+      "path": "src/MechKit/Core/AppPaths.cs",
+      "hash": "BFD5D520341DE69A5A63A676276FC0AC5C54DFF4068EE2707307EB3BA7794A75",
+      "bytes": 971,
+      "lines": 35
+    },
+    {
+      "path": "src/MechKit/Core/BomAssets.cs",
+      "hash": "78D9FAF30BB49153F9FDD88584E92CC6B0858C8706DC4C34677B78347B78A438",
+      "bytes": 5764,
+      "lines": 123
+    },
+    {
+      "path": "src/MechKit/Core/BomNoteStore.cs",
+      "hash": "D248243C65337C55788BECFF187EA3B6D3C28E39F0435727790D99CB2D2BCAEB",
+      "bytes": 3993,
+      "lines": 80
+    },
+    {
+      "path": "src/MechKit/Core/DesignNoteStore.cs",
+      "hash": "D54200762F262CFCAF35CF21A759BF5AE8D3D28F81E1AE66A5FEB0D18A03DD20",
+      "bytes": 2851,
+      "lines": 63
+    },
+    {
+      "path": "src/MechKit/Core/IconResources.cs",
+      "hash": "89A3125B30C81DF8B293A6DCE3DA93A1A02440BBEB99A6E886690D8D5D253361",
+      "bytes": 3960,
+      "lines": 118
+    },
+    {
+      "path": "src/MechKit/Core/Log.cs",
+      "hash": "EAAE14C0C44B5255C7AAC308BBFAB861EEF080305578D32B9183FE60FEA419E6",
+      "bytes": 2284,
+      "lines": 84
+    },
+    {
+      "path": "src/MechKit/Core/NamingOptionsFactory.cs",
+      "hash": "5A322F151A21EF7D696E2A596EE25FCFA7F43632129EBF40F6041616BA0E7895",
+      "bytes": 17057,
+      "lines": 427
+    },
+    {
+      "path": "src/MechKit/Core/OperationTrace.cs",
+      "hash": "59181C14A9F058B14003C81622D31DBC022F87348D7776546974E9994962297C",
+      "bytes": 7480,
+      "lines": 168
+    },
+    {
+      "path": "src/MechKit/Core/PartCategory.cs",
+      "hash": "AEDCF321ADA97790E38333D8F0976F7F44918492477D186D6E6FC885D4963D6C",
+      "bytes": 2114,
+      "lines": 39
+    },
+    {
+      "path": "src/MechKit/Core/PartNaming.cs",
+      "hash": "DBEE80DF3B730C02654FAAB81B59800632E31CFE5FB3F5BC92D915FBF11DEB0D",
+      "bytes": 41162,
+      "lines": 1039
+    },
+    {
+      "path": "src/MechKit/Core/QuickPartsLibrary.cs",
+      "hash": "7864085FAC59D5735DB692C845C07913A7F3EEEEA574732A435E80D991FC2F88",
+      "bytes": 5572,
+      "lines": 105
+    },
+    {
+      "path": "src/MechKit/Core/SettingsTransfer.cs",
+      "hash": "3B8FDE9FC0F4E5AD815ECC31671A30153502C17E43828E98FA1A8893B68455B3",
+      "bytes": 7843,
+      "lines": 218
+    },
+    {
+      "path": "src/MechKit/Core/SwFolders.cs",
+      "hash": "3579198BE56BD7A07B9DE67CEBA58BEBCF1350EE8E4A68BA9CC23A2B28B34DED",
+      "bytes": 5516,
+      "lines": 149
+    },
+    {
+      "path": "src/MechKit/Core/SwUtils.cs",
+      "hash": "B098F059304CBA474CAB2BBBAD007997E05A61D2384D86D2FBA9495DA5E66878",
+      "bytes": 4528,
+      "lines": 154
+    },
+    {
+      "path": "src/MechKit/Core/SwWindow.cs",
+      "hash": "54DF8927BE17ED6C95C325389F2FD1C9422EB923125D7B99792245E9C5E7143A",
+      "bytes": 465,
+      "lines": 21
+    },
+    {
+      "path": "src/MechKit/Core/VendorKeywords.cs",
+      "hash": "E4A9ECEA0E8AA9FBA3CF9EF8BD5C646C95C35BA38DAAE24C1DD7DEFED9EB7914",
+      "bytes": 2326,
+      "lines": 64
+    },
+    {
+      "path": "src/MechKit/Core/WeldmentLibrary.cs",
+      "hash": "2BB7CE59DD3B1C7F9BC6A07A373F8C3B5E89DD04784545AF3260CE8A86A89492",
+      "bytes": 5193,
+      "lines": 141
+    },
+    {
+      "path": "src/MechKit/Features/BomExcelExporter.cs",
+      "hash": "D59F6712FDE56A2F5F3206521769938BEFD592BE71082F7D86D13F45FA273E09",
+      "bytes": 17409,
+      "lines": 275
+    },
+    {
+      "path": "src/MechKit/Features/BomExcelLink.cs",
+      "hash": "2F5708F545E7BDA577CA8D063077FB08514F7C452C57B8DC76DF587A2984748D",
+      "bytes": 2018,
+      "lines": 36
+    },
+    {
+      "path": "src/MechKit/Features/BomImportPlan.cs",
+      "hash": "20AB9635E871327183A6465265030794C2B188881B1CF42E058DBD63FDE9C867",
+      "bytes": 14340,
+      "lines": 212
+    },
+    {
+      "path": "src/MechKit/Features/BomImporter.cs",
+      "hash": "7ACF820D4A2E48398DE2989AB20909535783630BF051499932A1EE37B8909B39",
+      "bytes": 23704,
+      "lines": 421
+    },
+    {
+      "path": "src/MechKit/Features/CustomProperty.cs",
+      "hash": "C5094D714E72050FC696C7289B634D3AF6EBE005F6846348D6A99E7A60F50E48",
+      "bytes": 4172,
+      "lines": 126
+    },
+    {
+      "path": "src/MechKit/Features/ExportService.cs",
+      "hash": "04C34823E3A113CAD659C3C345492C362758706CB60CE968560BFEA656DF126C",
+      "bytes": 28485,
+      "lines": 720
+    },
+    {
+      "path": "src/MechKit/Features/LaserDxfService.cs",
+      "hash": "6AC70BBE0AF1A68EA8F9A6502021CEC957817BC54F4C615BA5D988A8A81976FF",
+      "bytes": 2397,
+      "lines": 48
+    },
+    {
+      "path": "src/MechKit/Features/MachiningDrawingBuilder.cs",
+      "hash": "E5DC6C308EF07A0FE410A3652C703422D6491D821754507BEA74985BF40163BB",
+      "bytes": 14620,
+      "lines": 230
+    },
+    {
+      "path": "src/MechKit/Features/P6061CopyService.cs",
+      "hash": "E04F9BBB2011C90B7289E6F92732CE277599A2D5F7B150E20997AA00F435A93D",
+      "bytes": 3382,
+      "lines": 61
+    },
+    {
+      "path": "src/MechKit/Features/PartListService.cs",
+      "hash": "E97E7A59114A2A45A05ED5E57AC7AD18690C9A8C0475E3F470D3B6A6E139776B",
+      "bytes": 124892,
+      "lines": 2739
+    },
+    {
+      "path": "src/MechKit/Features/PlateDrawingService.cs",
+      "hash": "6AD2A57F902AD522F55196804ED5A47A9297E2343779A6B77D6F225FC2CC998D",
+      "bytes": 38808,
+      "lines": 637
+    },
+    {
+      "path": "src/MechKit/Features/PlateGeometry.cs",
+      "hash": "57ABD4292F3938AA8A4F7A874FD6640935DC490EA0CBF03E6311FE092D84356F",
+      "bytes": 7514,
+      "lines": 139
+    },
+    {
+      "path": "src/MechKit/Features/PrintHoleCompensation.cs",
+      "hash": "3340831A02D3333B4BDE00EF6A05A8F486C011426998499968F30B3123D9A6E2",
+      "bytes": 12988,
+      "lines": 265
+    },
+    {
+      "path": "src/MechKit/Features/PropertyService.cs",
+      "hash": "2819B34404581650358D2A7193BF52DF250A8B5CB90732B610BB3F0D4C7D3A9E",
+      "bytes": 11239,
+      "lines": 332
+    },
+    {
+      "path": "src/MechKit/Features/PurchaseLinkService.cs",
+      "hash": "2F67C5CBD41852C4BD21166AB0920BE620B7B6D008242F575CBBFB2206E098ED",
+      "bytes": 4923,
+      "lines": 92
+    },
+    {
+      "path": "src/MechKit/Features/QuickAnnotationService.cs",
+      "hash": "AAF857136ECBF2329466A0116EAE4CE8F5CBCD7161FC6F3F568EA159F0E7934D",
+      "bytes": 20477,
+      "lines": 338
+    },
+    {
+      "path": "src/MechKit/Features/QuickExport.cs",
+      "hash": "C23B6F71F130DE470157416096A1177F955545180B4FE2AB04DD94A93E235E4B",
+      "bytes": 7507,
+      "lines": 168
+    },
+    {
+      "path": "src/MechKit/Features/TechnicalRequirements.cs",
+      "hash": "F4BBB29112BD7664F618A6AFB85B3F8DD40BE60DC305C129ACC9374C4BE3583D",
+      "bytes": 5892,
+      "lines": 104
+    },
+    {
+      "path": "src/MechKit/IAddinHost.cs",
+      "hash": "F1D9429053CACE54BDBB8B35A9AE32B4FD8295344D91668B3310E6C118674409",
+      "bytes": 2363,
+      "lines": 62
+    },
+    {
+      "path": "src/MechKit/MechKit.csproj",
+      "hash": "366F4EFCB1FC1EF8AE3A4D89DA00BF29522B5C4AA66196BFB10F660A6974EF49",
+      "bytes": 1991,
+      "lines": 48
+    },
+    {
+      "path": "src/MechKit/MechKitAddin.cs",
+      "hash": "9E1C844FD958EC6369551667A2CC248C15241A69FE2169834E852295F7F8D4D9",
+      "bytes": 125554,
+      "lines": 3000
+    },
+    {
+      "path": "src/MechKit/Resources/drawings/plate-a3-third-angle.drwdot",
+      "hash": "E6EC7257ECE5D0C82F22239E07E76EFACD51DE574E2916D418B224D7F7F4A999",
+      "bytes": 96487,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/main128.png",
+      "hash": "B59733AA9F3E8F856BFD30ADD6A26E8240C9EF3E488DF3A801F7ACCB593328FE",
+      "bytes": 2246,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/main20.png",
+      "hash": "3F682707DF7BB0E12ABD19D5C646E922800F29D657A855CEB81AFB911083211F",
+      "bytes": 468,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/main32.png",
+      "hash": "223E99BA988EC40612D3FCA965787942F2BA183B523BFA5C43769188DC26E299",
+      "bytes": 669,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/main40.png",
+      "hash": "D7E0FFA5209285D2EFB2C96F1568582C247D2A9668544D267485C4120E5D6965",
+      "bytes": 800,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/main64.png",
+      "hash": "BBC4642732734620A1AFD2092B76CFD37D084377D028749AA45F3ED6E3631D1D",
+      "bytes": 1239,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/main96.png",
+      "hash": "6E68F72E02722638D64AD4E849E82BD0C32EB9CCC684A6E2845F2082273B95A9",
+      "bytes": 1646,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/strip128.png",
+      "hash": "9A7CADB3BBD7C2EA7074E7D335089A316678C286EF07F0DB8B7B9C7DAEDABF52",
+      "bytes": 35265,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/strip20.png",
+      "hash": "7411B17DFA971417F56DF85A1F0D9851E2A8508D41DAA32E494A8D510548E065",
+      "bytes": 3895,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/strip32.png",
+      "hash": "0544E2E260646A4F022ED21ED778EBB399A5892C3DEA0F78281DB3B99315AB89",
+      "bytes": 6321,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/strip40.png",
+      "hash": "48419F6A505EBD210210A47BA689205AB19498E69793BB54BE882D99FCBE8983",
+      "bytes": 8348,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/strip64.png",
+      "hash": "48AC7B12366B03F087AF3D057F7CC5AF456C23DC7DE7108D819A11C2E4539A0D",
+      "bytes": 14612,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/strip96.png",
+      "hash": "3467E07C84DA85BC309EAB937A77B8CE0E175123542E66B345FA8AB0ADC487A2",
+      "bytes": 24813,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/Resources/icons/taskpane.png",
+      "hash": "3F682707DF7BB0E12ABD19D5C646E922800F29D657A855CEB81AFB911083211F",
+      "bytes": 468,
+      "lines": 0
+    },
+    {
+      "path": "src/MechKit/UI/AboutForm.cs",
+      "hash": "AB2EB282C73850A69EEFE7ADF864A2D53DCA631027F05C4110ECC544420FCE64",
+      "bytes": 5757,
+      "lines": 151
+    },
+    {
+      "path": "src/MechKit/UI/BatchExportForm.cs",
+      "hash": "955395554B624414F0AE991667FFF54D5BAD66C8754891A0D88A9E7CDCF02D18",
+      "bytes": 38078,
+      "lines": 943
+    },
+    {
+      "path": "src/MechKit/UI/BomColumnFilterForm.cs",
+      "hash": "7CC777AD744CA2BDE593BDB3FA152C2BFF0FBDAE19089456DB8014FFF3059519",
+      "bytes": 2847,
+      "lines": 50
+    },
+    {
+      "path": "src/MechKit/UI/BomImportReviewForm.cs",
+      "hash": "C47306E68A78687CA7E00DD46E3B260D73BDEB82F486130953377C486E2C6782",
+      "bytes": 4165,
+      "lines": 67
+    },
+    {
+      "path": "src/MechKit/UI/BomNotePanel.cs",
+      "hash": "54CEE3D43BF7130CB4D64DC6BBA50547B6FEA645177A482A85693160848B1960",
+      "bytes": 8875,
+      "lines": 148
+    },
+    {
+      "path": "src/MechKit/UI/CategoryRulesPanel.cs",
+      "hash": "9900E815E26A30EB4C0C3CDDE33EFEC69EF7E95ED7F60D271CD60807B55BF8D6",
+      "bytes": 8897,
+      "lines": 116
+    },
+    {
+      "path": "src/MechKit/UI/CommandPanel.cs",
+      "hash": "37D88E9688292A55974DADDBF6CB986F891E94FDBE0578EC0FF39195D6A3841A",
+      "bytes": 11532,
+      "lines": 182
+    },
+    {
+      "path": "src/MechKit/UI/DesignNotePanel.cs",
+      "hash": "0376F43258EE3C96E0E15B0D7A4A362732D94D74EC9E1294EDCF6E51FC0D79E1",
+      "bytes": 4995,
+      "lines": 101
+    },
+    {
+      "path": "src/MechKit/UI/FolderPicker.cs",
+      "hash": "8938841C9900B6A64E083458567B1A451AFD70491BBEA0535DAC0EAB92CA38AF",
+      "bytes": 4219,
+      "lines": 89
+    },
+    {
+      "path": "src/MechKit/UI/LogPanel.cs",
+      "hash": "254832606B16FDD8B5A59E7F69CE1A6C5B2C1A8C1433ACEA531D7A6602439C04",
+      "bytes": 5186,
+      "lines": 108
+    },
+    {
+      "path": "src/MechKit/UI/ModelPreviewCache.cs",
+      "hash": "228BCA7601563847BF70127F987CD719D704BC089B100304BE3255F022BDF726",
+      "bytes": 1701,
+      "lines": 37
+    },
+    {
+      "path": "src/MechKit/UI/ModelPreviewPopup.cs",
+      "hash": "7E2B9890ECA5893AC7A26C9658F65C6230F54132EEA3AD0AB9D9C1D4088E0C19",
+      "bytes": 2789,
+      "lines": 56
+    },
+    {
+      "path": "src/MechKit/UI/NamingRuleForm.cs",
+      "hash": "F25A1FCB8D72E9D5527A79E4D5B84CEFD2A2EBC0E8558F3F2669E706401A4328",
+      "bytes": 82059,
+      "lines": 1875
+    },
+    {
+      "path": "src/MechKit/UI/PartListForm.ParentAssemblies.cs",
+      "hash": "10D6B44A56DA47441B217B1D030F1F6F4D5CB97D63DBC35302974426818B3E56",
+      "bytes": 6101,
+      "lines": 120
+    },
+    {
+      "path": "src/MechKit/UI/PartListForm.RowHighlight.cs",
+      "hash": "43A29D434B9B321A274A5BEFAF3C5D2A38D9D3B8B83AC09AB0F8DA2390DE0FC6",
+      "bytes": 1945,
+      "lines": 44
+    },
+    {
+      "path": "src/MechKit/UI/PartListForm.Spreadsheet.cs",
+      "hash": "B69C538797AA3B27194FC54D04E476A7E4ACC129CE3BC0A842119E72DCCD2F2C",
+      "bytes": 9429,
+      "lines": 172
+    },
+    {
+      "path": "src/MechKit/UI/PartListForm.cs",
+      "hash": "327E9D8FCF8CA049C20F84CC158669CEA795AF3DEE27E6268625576516648A67",
+      "bytes": 133908,
+      "lines": 2814
+    },
+    {
+      "path": "src/MechKit/UI/PartsLibraryPanel.cs",
+      "hash": "C7B050406D9E61B2BFDA32D88A3C1F1DFC675116D79505FAC29473D41CF42699",
+      "bytes": 16994,
+      "lines": 302
+    },
+    {
+      "path": "src/MechKit/UI/PlateDrawingForm.cs",
+      "hash": "73B7D64C7FDBF548287744AC344CF37589BEFB14003AA04255569B711E5389D2",
+      "bytes": 5302,
+      "lines": 89
+    },
+    {
+      "path": "src/MechKit/UI/PropertyToolForm.cs",
+      "hash": "1E1001C6EF97B4D20BFF7AB8321734896CE2F8BECFD36BDD002EFF428648FCD0",
+      "bytes": 18996,
+      "lines": 509
+    },
+    {
+      "path": "src/MechKit/UI/QuickAnnotationForm.cs",
+      "hash": "05E70442DA221A57908671715D93BA32AD1E9194960800D6415520CCD2838D5A",
+      "bytes": 17159,
+      "lines": 280
+    },
+    {
+      "path": "src/MechKit/UI/QuickExportPanel.cs",
+      "hash": "F196EEEBCF95944336CA257CA89939C6F727BBA063E5EC3A1C735B114E9FC4E9",
+      "bytes": 5918,
+      "lines": 102
+    },
+    {
+      "path": "src/MechKit/UI/SettingsForm.cs",
+      "hash": "EBEEF0B8901AD23E4D1331BCC46A4634C4E610D3D8DA1DE9612CB51E717795A5",
+      "bytes": 60633,
+      "lines": 1327
+    },
+    {
+      "path": "src/MechKit/UI/TaskPaneControl.cs",
+      "hash": "454D9EA4F9B0302FE2423419B3AC77D40B69B551BA17191E333AE636A021FD42",
+      "bytes": 34613,
+      "lines": 859
+    },
+    {
+      "path": "src/MechKit/UI/TechnicalRequirementsForm.cs",
+      "hash": "904DCA83B18126226F7246922CDEE68AC919AB616BD8C0B2A5EC7EA49068E8DC",
+      "bytes": 9445,
+      "lines": 110
+    },
+    {
+      "path": "src/MechKit/UI/Theme.cs",
+      "hash": "0791D4D041D3EE26F209CB14B4A21DCF60C4A09431B3943CF5437D72D1F35D79",
+      "bytes": 6997,
+      "lines": 184
+    },
+    {
+      "path": "src/MechKit/UI/WindowLayout.cs",
+      "hash": "0D3C97C8D4C3CD3883A0F4F1933800B87EE0611E3BE6FE3DBF2FA156144F1B79",
+      "bytes": 34520,
+      "lines": 755
+    },
+    {
+      "path": "tools/DocInspector/DocInspector.csproj",
+      "hash": "4F5935EB73C0762C5483798DA3AD222FC5679D9F4CDB95E627B13012884C5FA4",
+      "bytes": 1522,
+      "lines": 38
+    },
+    {
+      "path": "tools/DocInspector/Program.cs",
+      "hash": "E12226CF3D8A3C62356B1232B00B68D165E84A1D1AFEB37DF609B2AF9E01EF4C",
+      "bytes": 21217,
+      "lines": 559
+    },
+    {
+      "path": "tools/Enable-FusionLog.ps1",
+      "hash": "C90423F80108360AAB5F0D6EF8721FE93F74C4CAB627B07112B231DAE98DB422",
+      "bytes": 2097,
+      "lines": 56
+    },
+    {
+      "path": "tools/Generate-Icons.ps1",
+      "hash": "BA37A93D8BA8826A902FFEB98D840B72B5FB4503E17ECEBA0C6BB5D9A3CBCE30",
+      "bytes": 20223,
+      "lines": 503
+    },
+    {
+      "path": "tools/Install-Addin.ps1",
+      "hash": "B301985AA751EE98EC1ECD83FE1956623242E424FD569740DC8FA6B7C4FD6245",
+      "bytes": 14452,
+      "lines": 371
+    },
+    {
+      "path": "tools/Measure-PreviewActivity.ps1",
+      "hash": "13BC096CA3ECCF15CAC2EC481C4D08ECC946037C604446B5EA75C71F7D631CB2",
+      "bytes": 3363,
+      "lines": 47
+    },
+    {
+      "path": "tools/MechKitHarness/FakeHost.cs",
+      "hash": "C4D52FDF91B56272020C825425EEBA3C26DF441EE2CDAB113FDFCBF6D8476871",
+      "bytes": 4452,
+      "lines": 140
+    },
+    {
+      "path": "tools/MechKitHarness/MechKitHarness.csproj",
+      "hash": "52DABA9F836D56BBC50FF3809D4EA29215A2C74CAAC6A13676D9AC463C5EC59A",
+      "bytes": 1574,
+      "lines": 39
+    },
+    {
+      "path": "tools/MechKitHarness/Program.cs",
+      "hash": "456D1CEE7DEF910F7EFA1E27673DFF774FCF5294D65E5DC977AD6DB850C5DFB4",
+      "bytes": 20087,
+      "lines": 516
+    },
+    {
+      "path": "tools/MechKitHarness/TabPreviewForm.cs",
+      "hash": "E8AEDEEAA2BEA21B93D08667F1D64575C405326190C6369AFA2ACC08CC278E58",
+      "bytes": 21832,
+      "lines": 547
+    },
+    {
+      "path": "tools/Probe-ComActivation.ps1",
+      "hash": "C5590DE42E4597B2A9874F16826BDB1E99EDD6BB8C7F70394324CA8996B4D893",
+      "bytes": 4043,
+      "lines": 106
+    },
+    {
+      "path": "tools/Test-Addin.ps1",
+      "hash": "F8D2AE6A7FA7198A95F86E265EC5917BCD70FCE8618EF8C4104F8162B25AB9C1",
+      "bytes": 8889,
+      "lines": 229
+    },
+    {
+      "path": "tools/Test-BatchExport.ps1",
+      "hash": "EA216A113BF60016348C6B43B77EC5157DAC85CAA9CD74D578A727257C235C5D",
+      "bytes": 11516,
+      "lines": 159
+    },
+    {
+      "path": "tools/Test-BomAgentMarker.ps1",
+      "hash": "F309A6DCB4A7FB110F0E5E0553EECBCA2C5CFC65852870C1285839037A761D4E",
+      "bytes": 5040,
+      "lines": 70
+    },
+    {
+      "path": "tools/Test-BomAssets.ps1",
+      "hash": "AF9A2D5ED80CC4043453B0B3F8EFB9ECAC7F135568EF78226F7DB666279BF5B7",
+      "bytes": 4550,
+      "lines": 74
+    },
+    {
+      "path": "tools/Test-BomColumnFilters.ps1",
+      "hash": "B91E0C314057FBCF79FC570B5B903C205972E278B25378E5E99D08CDA8A9986F",
+      "bytes": 3321,
+      "lines": 53
+    },
+    {
+      "path": "tools/Test-BomExcel.ps1",
+      "hash": "D91CA9ED4EE64AFE1734D31F529D43D84E806758F6794FCBB6A45F6556148298",
+      "bytes": 4875,
+      "lines": 77
+    },
+    {
+      "path": "tools/Test-BomImport.ps1",
+      "hash": "734F87FB6D4430D3167250660C5DF54562C4F72E4ACA8096444A5205D50B9D29",
+      "bytes": 13540,
+      "lines": 173
+    },
+    {
+      "path": "tools/Test-BomImportPlan.ps1",
+      "hash": "09D1EF2AA189ED1504DBE320BEE16080AAB19C632EEA9B6B2039DC09F46EA470",
+      "bytes": 5973,
+      "lines": 91
+    },
+    {
+      "path": "tools/Test-BomInlineEditing.ps1",
+      "hash": "3C2DFCBBDCB98475252555D576ED14CE396D06EB0A43DC50B15855AC268DB756",
+      "bytes": 2934,
+      "lines": 46
+    },
+    {
+      "path": "tools/Test-BomIntegration.ps1",
+      "hash": "E6DAA305D06FF7479E597E344634050271CE4D0A7218B392258F80237C462C21",
+      "bytes": 16279,
+      "lines": 326
+    },
+    {
+      "path": "tools/Test-BomMerge.ps1",
+      "hash": "38AD610BBD1C6AADAB580EF0AE4E8A0BA1DB3B35177CBD5AA6F579F043E8FD3F",
+      "bytes": 3834,
+      "lines": 56
+    },
+    {
+      "path": "tools/Test-BomNotePanel.ps1",
+      "hash": "2B7AD143694440E7773D6385DB26B40F3205DC27A1CE7D7F90C2A2DF2A6827EF",
+      "bytes": 4545,
+      "lines": 53
+    },
+    {
+      "path": "tools/Test-BomNoteStore.ps1",
+      "hash": "8B927800221714D534E3F42ED43B8B06019D08B891C80D282EE6A257DE07E96B",
+      "bytes": 1841,
+      "lines": 25
+    },
+    {
+      "path": "tools/Test-BomPreview.ps1",
+      "hash": "A455B9FD38932A1795999A3C71E6418913F799F7890FAC6C777A1084A5A9A9A5",
+      "bytes": 1877,
+      "lines": 31
+    },
+    {
+      "path": "tools/Test-BomReconciliation.ps1",
+      "hash": "852B802EF2FC3EFD9E14940DDC685B4265445F965669CA6767747D2E0DF0C049",
+      "bytes": 2654,
+      "lines": 39
+    },
+    {
+      "path": "tools/Test-BomRename.ps1",
+      "hash": "6D41C2244DDB181494FC0D2592DFA22E5BDEA5A628579739C0F4F4F7A1B966EA",
+      "bytes": 476,
+      "lines": 6
+    },
+    {
+      "path": "tools/Test-BomSearch.ps1",
+      "hash": "B4D1C4B434CA12C746C8ADC6215B099D65D458EAACD00FF56FDAFE27D4A1BC58",
+      "bytes": 2822,
+      "lines": 46
+    },
+    {
+      "path": "tools/Test-BomSpreadsheet.ps1",
+      "hash": "A321676DE83789BBE3C0D24991416D3B376C9DC2923F973830439847FA99BBE7",
+      "bytes": 5093,
+      "lines": 77
+    },
+    {
+      "path": "tools/Test-BomSummary.ps1",
+      "hash": "F8046BD2CB4AEFBA717DF0D3D0EBE8510DB08A08880818CA4518F95A3FFE38DC",
+      "bytes": 5548,
+      "lines": 87
+    },
+    {
+      "path": "tools/Test-BomWorkspace.ps1",
+      "hash": "5E380C3D96B48038435080CD63A6B5C48620136F12E9A61139A1411B76A128C3",
+      "bytes": 2619,
+      "lines": 39
+    },
+    {
+      "path": "tools/Test-Categories.ps1",
+      "hash": "B0D452384065426E17BEA6F514FBE084BD8F2D72D14AE36BF723E1219AEAEB85",
+      "bytes": 4410,
+      "lines": 61
+    },
+    {
+      "path": "tools/Test-CommandPanel.ps1",
+      "hash": "2D88274D3609C23FB0CB50B39D02F2F437BB0A8AE41A2D9DEF4D367A47436DFB",
+      "bytes": 5338,
+      "lines": 85
+    },
+    {
+      "path": "tools/Test-DesignNote.ps1",
+      "hash": "687DC4444E9252C9FD216A58FB291F1E8AA187A98373EEB76AAAC59C0F4DEAD3",
+      "bytes": 5845,
+      "lines": 98
+    },
+    {
+      "path": "tools/Test-DesignTreeLayout.ps1",
+      "hash": "5A655160D958F615BDF4280E90868F60E1A5A2F33FD540809372C2DEBEC24203",
+      "bytes": 15923,
+      "lines": 221
+    },
+    {
+      "path": "tools/Test-DrawingToleranceLive.ps1",
+      "hash": "104EB8582E79ED5E7D311126B581A20CDC57A2B7FD8A7A2A6DF2A5A21E3E65DC",
+      "bytes": 3520,
+      "lines": 47
+    },
+    {
+      "path": "tools/Test-ExportSecondField.ps1",
+      "hash": "A234C5F3E19EB734E82208FB6C49118682C515B8C2554C9615598E799732C30F",
+      "bytes": 3784,
+      "lines": 59
+    },
+    {
+      "path": "tools/Test-FieldCards.ps1",
+      "hash": "FAC749E0B300CAF28E3E017CD38298589CA42A2F590D9C3B7D084E0D9410C20A",
+      "bytes": 1959,
+      "lines": 39
+    },
+    {
+      "path": "tools/Test-HoleAnnotationLive.ps1",
+      "hash": "3AB534A54F8A84B5D219CF31A5B7258489053640E0062BC18BE1DA7FFB0CA5AD",
+      "bytes": 4691,
+      "lines": 59
+    },
+    {
+      "path": "tools/Test-LaserDxf.ps1",
+      "hash": "377BAD9F038BB454057BC7D48DFE4131D9FEC7C70558D1DEBF5D181538B703F4",
+      "bytes": 1866,
+      "lines": 21
+    },
+    {
+      "path": "tools/Test-LinkedExcel.ps1",
+      "hash": "7817ACEC29C7FADA5AA99DCFF2125C9C1055A89863E84AEE9470539369BE0F8A",
+      "bytes": 3793,
+      "lines": 47
+    },
+    {
+      "path": "tools/Test-MachiningDrawing.ps1",
+      "hash": "A4DE1044A2ED405D78CDE39DEBF7FC9BA6AE0A3144E51560E356EF987FAFE039",
+      "bytes": 1544,
+      "lines": 26
+    },
+    {
+      "path": "tools/Test-MaterialRowExpansion.ps1",
+      "hash": "78CE7E1A5C86664350192B766B8E5722F460782C1FBCC24468098C7C61224A72",
+      "bytes": 2000,
+      "lines": 32
+    },
+    {
+      "path": "tools/Test-ModelPreviewCache.ps1",
+      "hash": "8465F82EBED84FC43E6931DA90983325D87FCAACD4FFDE45686D1CCB0C0F6C06",
+      "bytes": 1707,
+      "lines": 30
+    },
+    {
+      "path": "tools/Test-ModelPreviewPopup.ps1",
+      "hash": "42C71947F6DE947B2462F5E8EB9C1A1C4995B30BF8875D42B5B00863059016FD",
+      "bytes": 2230,
+      "lines": 43
+    },
+    {
+      "path": "tools/Test-Naming.ps1",
+      "hash": "318D37F8AC2CCC5B0714A89BE0E398CD324655709311251EDFFD7C5604EA45B5",
+      "bytes": 19577,
+      "lines": 415
+    },
+    {
+      "path": "tools/Test-OperationTrace.ps1",
+      "hash": "5A814463801A64CB90EE56EF2A2D6702ABD192D66C00B5D2CF5E533F75A6A217",
+      "bytes": 1770,
+      "lines": 33
+    },
+    {
+      "path": "tools/Test-P6061Copy.ps1",
+      "hash": "CE9FCA1B07B88448F6F7812D26AD531358998BF8593236EA69A276A57D6A2EB3",
+      "bytes": 2272,
+      "lines": 34
+    },
+    {
+      "path": "tools/Test-ParentAssemblyMenu.ps1",
+      "hash": "605E6C10A287A2DD0922882FFA3746135FB707C80998ED73B78D3080792A51BB",
+      "bytes": 2636,
+      "lines": 36
+    },
+    {
+      "path": "tools/Test-PartsLibrary.ps1",
+      "hash": "6936CA4310DFEB395D5412CDFAAB347B22A6D7247C5110D30D3CB3EF8DD2C042",
+      "bytes": 3509,
+      "lines": 59
+    },
+    {
+      "path": "tools/Test-PlateDrawing.ps1",
+      "hash": "1BD15BB55F181181959009945431E8450C377E4336A57CBCCE66DE0E98A091E8",
+      "bytes": 3183,
+      "lines": 43
+    },
+    {
+      "path": "tools/Test-PurchaseLinkLive.ps1",
+      "hash": "6DBEDFFD07313A64B5F22403D47B2BBA3FF7D4A3AD157EEB7074E6B95AE75293",
+      "bytes": 3970,
+      "lines": 55
+    },
+    {
+      "path": "tools/Test-QuickAnnotation.ps1",
+      "hash": "133C041969B8C71A7BACBEB82B0069FFA072DA510B1695F0450EE7A68DCD2207",
+      "bytes": 8631,
+      "lines": 129
+    },
+    {
+      "path": "tools/Test-SettingsLayout.ps1",
+      "hash": "4DA0DB09054860A50154674CA1C2595D515AA2699FCC9AE5ACD8EF09B73EDF8F",
+      "bytes": 1351,
+      "lines": 19
+    },
+    {
+      "path": "tools/Test-StandardNameModel.ps1",
+      "hash": "EAEA331E27AE9B390EBDE39A6B868AA977717FB051F913D410FFF7235701A019",
+      "bytes": 1953,
+      "lines": 31
+    },
+    {
+      "path": "tools/Test-TechnicalRequirements.ps1",
+      "hash": "A387D3D14D0830A1B4C29D563AEC38787DBA61B4BA4626A9F92D72AFAF79DB2F",
+      "bytes": 4265,
+      "lines": 63
+    },
+    {
+      "path": "tools/Test-WindowLowering.ps1",
+      "hash": "7CF8FB89B3EC7B94B2C4F24C007710A8BE168F526134A9A10B06ADB0556A5BE0",
+      "bytes": 5110,
+      "lines": 73
+    },
+    {
+      "path": "tools/Test-WindowShortcuts.ps1",
+      "hash": "0D47F799E47E05FBAA9949F8755BF5D2EC948B2966BBA3C0D31EC5B6863BC746",
+      "bytes": 2713,
+      "lines": 53
+    },
+    {
+      "path": "tools/Uninstall-Addin.ps1",
+      "hash": "68057F6EB3E440358BD438FB54DDE0F9A9CDA750ED61EED3222B4B552CE39D47",
+      "bytes": 3790,
+      "lines": 103
+    },
+    {
+      "path": "tools/Update-RegisteredAddin.ps1",
+      "hash": "8E28E5B95874DA5C45B94AD28ED26CB33E8CDC3FF29E69AC7A276C102894E75F",
+      "bytes": 1494,
+      "lines": 28
+    },
+    {
+      "path": "tools/Update-Version.ps1",
+      "hash": "090757FDA8D501EF8E13BE2A7DF025C2575D8E515480775E9183BB93D18E4AB0",
+      "bytes": 7555,
+      "lines": 168
+    },
+    {
+      "path": "tools/testdata/BomRenameChecks.cs",
+      "hash": "CB73A92B24AE79044DAECBE3B4B07927F0896CFAC8C1FC6F02BB0378750D976D",
+      "bytes": 6539,
+      "lines": 109
+    },
+    {
+      "path": "tools/testdata/MachiningDrawingLiveTest.cs",
+      "hash": "7A1D81E5820C9FEED6EEFCBD4C4187307685BB808440BF338CD54413C2B486AC",
+      "bytes": 5116,
+      "lines": 88
+    },
+    {
+      "path": "tools/testdata/PlateDrawingLiveTest.cs",
+      "hash": "65E028DFCA516BBD7706A4174B7CE0F50450308E144006D146A030286CD0BF0C",
+      "bytes": 14220,
+      "lines": 232
+    },
+    {
+      "path": "tools/testdata/bom-integration.json",
+      "hash": "A42503675173D3F49BDD8DD43FF9F5CE31E80A822DD1E12AD5C9A9697E0BD3C8",
+      "bytes": 4073,
+      "lines": 174
+    },
+    {
+      "path": "tools/testdata/design-note.json",
+      "hash": "AEFB7A8AC513C300B4AAE5C40448A1AAEDF4326457135D64845DC82D5D0221D1",
+      "bytes": 103,
+      "lines": 4
+    },
+    {
+      "path": "tools/testdata/naming-cases.json",
+      "hash": "FED36AD1C00D7CD889DD6EC3C402409B327805FD5261F049A292820A38131BD9",
+      "bytes": 13266,
+      "lines": 428
+    }
+  ]
 }
