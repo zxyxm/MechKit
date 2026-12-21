@@ -30,7 +30,22 @@ try {
  } finally { $exportPanel.Dispose() }
  [Windows.Forms.Application]::DoEvents()
  $groups=$panel.Controls[0].GetControlFromPosition(0,0)
- if($groups.Controls.Count -ne (6 + $a.GetType('MechKit.Core.PartCategory').GetMethod('Load').Invoke($null,@($settings)).Count)) { throw 'Category count' }
+ $expectedCount=7 + $a.GetType('MechKit.Core.PartCategory').GetMethod('Load').Invoke($null,@($settings)).Count
+ if($groups.Controls.Count -ne $expectedCount) { throw 'Category count' }
+ $expectedGroups = [ordered]@{
+  '批量处理' = @('预览和导出 BOM', '属性批量写入', '大类管理')
+  '实体操作' = @('一键另存为 STP 到桌面', '打开所在文件夹', '另存虚拟装配体')
+  '3D打印' = @('一键增大孔径', '一键另存为 STP 到桌面')
+  '工程图' = @('板件一键出图', '车铣件出图', '标注助手', '激光切割 DXF', '一键拷贝 p6061', '技术要求')
+  '命名工具' = @('下划线转短横线', '撤回命名', '写入当天日期', '写入装配', '写入组件')
+ }
+ $index=0
+ foreach($entry in $expectedGroups.GetEnumerator()) {
+  $section=$groups.Controls[$index++]
+  if($section.GetControlFromPosition(0,0).Text -cne $entry.Key) { throw "Unexpected group order: $($entry.Key)" }
+  $labels=@($section.GetControlFromPosition(0,($section.RowCount-1)).Controls | ForEach-Object {$_.Text})
+  if(($labels -join '|') -cne ($entry.Value -join '|')) { throw "Unexpected commands: $($entry.Key)" }
+ }
  foreach($section in $groups.Controls) {
   if($section.GetType().Name -eq 'QuickExportPanel') {
    if(@($section.Controls | Where-Object {$_ -is [Windows.Forms.Button]}).Count -ne 3) { throw 'Quick export actions missing' }
@@ -38,7 +53,7 @@ try {
    if(@($section.Controls | Where-Object {$_ -is [Windows.Forms.CheckBox]}).Count -ne 2) { throw 'Export options missing' }
    continue
   }
-  $grid=$section.GetControlFromPosition(0,1)
+  $grid=$section.GetControlFromPosition(0,($section.RowCount-1))
   if($grid.RowCount -gt 6) { throw 'Too many rows' }
   for($i=0;$i -lt $grid.Controls.Count;$i++) {
    $button=$grid.Controls[$i]
@@ -46,9 +61,13 @@ try {
    if($button.Height -lt 28 -or $button.Width -lt $button.PreferredSize.Width) { throw 'Clipped button' }
   }
  }
- if($groups.Controls[4].GetControlFromPosition(0,1).GetControlFromPosition(0,1).Text -match '材料') { throw 'Material label prefix remains' }
+ if($groups.Controls[5].GetControlFromPosition(0,1).GetControlFromPosition(0,1).Text -match '材料') { throw 'Material label prefix remains' }
+ $printInput=$groups.Controls.Find('printHoleIncrease',$true)[0]
+ if($printInput.Value -ne 0.05) { throw 'Default print hole compensation must be 0.05 mm' }
+ $printInput.Value=0.125
  $t.GetMethod('Rebuild',[Reflection.BindingFlags]'Instance,NonPublic').Invoke($panel,@())
- if($groups.Controls.Count -ne (6 + $a.GetType('MechKit.Core.PartCategory').GetMethod('Load').Invoke($null,@($settings)).Count)) { throw 'Rebuild duplicated categories' }
+ if($groups.Controls.Count -ne $expectedCount) { throw 'Rebuild duplicated categories' }
+ if($groups.Controls.Find('printHoleIncrease',$true)[0].Value -ne 0.125) { throw 'Rebuild reset custom hole compensation' }
  [Windows.Forms.Application]::DoEvents()
  if($PreviewPath) {
   $bmp=New-Object Drawing.Bitmap $form.Width,$form.Height

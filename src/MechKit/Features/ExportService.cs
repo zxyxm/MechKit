@@ -192,6 +192,61 @@ namespace MechKit.Features
     /// </summary>
     internal static class ExportService
     {
+        public static string SaveActiveStepToDesktop(ModelDoc2 doc, bool requirePrintCompensation = false)
+        {
+            if (doc == null || !ExportFormats.Step.Supports(doc.GetType()))
+                throw new InvalidOperationException("请先打开要导出的零件或装配体。");
+
+            var desktop = System.Environment.GetFolderPath(System.Environment.SpecialFolder.DesktopDirectory);
+            if (!Directory.Exists(desktop))
+                throw new DirectoryNotFoundException("找不到当前用户的桌面文件夹。");
+
+            var sourcePath = doc.GetPathName();
+            var name = string.IsNullOrEmpty(sourcePath) ? doc.GetTitle() : Path.GetFileName(sourcePath);
+            if (SwUtils.DocTypeFromPath(name) != 0)
+                name = Path.GetFileNameWithoutExtension(name);
+            foreach (var character in Path.GetInvalidFileNameChars())
+                name = name.Replace(character, '_');
+            name = name.Trim().TrimEnd('.');
+            if (name.Length == 0) name = "模型";
+
+            var printSuffix = PrintHoleCompensation.ExportSuffix(doc);
+            if (requirePrintCompensation && printSuffix.Length == 0)
+                throw new InvalidOperationException("请先为当前零件应用孔径补偿。");
+            if (printSuffix.Length > 0 && name.EndsWith(printSuffix, StringComparison.OrdinalIgnoreCase))
+                name = name.Substring(0, name.Length - printSuffix.Length);
+
+            var extension = ExportFormats.Step.Extension;
+            var temporaryPath = Path.Combine(desktop, "MechKit-" + Guid.NewGuid().ToString("N") + extension);
+            try
+            {
+                string message;
+                if (!SaveExport(doc, temporaryPath, null, out message))
+                    throw new InvalidOperationException(message);
+
+                for (var index = 0; ; index++)
+                {
+                    var fileName = index == 0 ? name + printSuffix + extension
+                        : string.Format("{0} ({1}){2}{3}", name, index, printSuffix, extension);
+                    var target = Path.Combine(desktop, fileName);
+                    try
+                    {
+                        File.Move(temporaryPath, target);
+                        return target;
+                    }
+                    catch (IOException) when (File.Exists(target) || Directory.Exists(target))
+                    {
+                        // 文件已存在时由 File.Move 拒绝覆盖，继续试下一个序号。
+                    }
+                }
+            }
+            finally
+            {
+                try { File.Delete(temporaryPath); }
+                catch (Exception ex) { Log.Warn("清理 STP 临时文件失败：" + ex.Message); }
+            }
+        }
+
         public static BatchExportReport Run(ISldWorks swApp, BatchExportOptions options,
             Action<string> log, Func<bool> isCancelled, Action<int, int> onProgress = null)
         {
@@ -386,26 +441,7 @@ namespace MechKit.Features
                     }
                 }
 
-                int errors = 0;
-                int warnings = 0;
-                var extension = doc.Extension;
-                if (extension == null)
-                {
-                    message = "无法访问文档扩展接口";
-                    return false;
-                }
-
-                // 避免仅导出用户当前选中的面或实体。
-                doc.ClearSelection2(true);
-                var ok = extension.SaveAs3(target,
-                    (int)swSaveAsVersion_e.swSaveAsCurrentVersion,
-                    (int)swSaveAsOptions_e.swSaveAsOptions_Silent,
-                    exportData, null, ref errors, ref warnings);
-
-                if (!ok)
-                {
-                    message = DescribeSaveAsError(errors);
-                }
+                var ok = SaveExport(doc, target, exportData, out message);
 
                 if (ok && stamp != null && stamp == ExportStamp(swApp, file, configuration, format))
                 {
@@ -434,6 +470,27 @@ namespace MechKit.Features
 
                 PropertyService.Release(doc);
             }
+        }
+
+        private static bool SaveExport(ModelDoc2 doc, string target, object exportData, out string message)
+        {
+            var extension = doc.Extension;
+            if (extension == null)
+            {
+                message = "无法访问文档扩展接口";
+                return false;
+            }
+
+            int errors = 0;
+            int warnings = 0;
+            // 避免仅导出用户当前选中的面或实体。
+            doc.ClearSelection2(true);
+            var ok = extension.SaveAs3(target,
+                (int)swSaveAsVersion_e.swSaveAsCurrentVersion,
+                (int)swSaveAsOptions_e.swSaveAsOptions_Silent,
+                exportData, null, ref errors, ref warnings);
+            message = ok ? string.Empty : DescribeSaveAsError(errors);
+            return ok;
         }
 
         private static bool IsExportPreference(string name)

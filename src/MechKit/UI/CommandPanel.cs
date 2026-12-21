@@ -11,6 +11,7 @@ namespace MechKit.UI
         private readonly MechKitAddin _addin;
         private readonly FlowLayoutPanel _groups;
         private readonly List<Image> _images = new List<Image>();
+        private decimal _printHoleIncrease = 0.05m;
         internal CommandPanel(MechKitAddin addin)
         {
             _addin = addin;
@@ -49,15 +50,21 @@ namespace MechKit.UI
                 while (_groups.Controls.Count > 0) _groups.Controls[0].Dispose();
                 foreach (var image in _images) image.Dispose();
                 _images.Clear();
-                AddGroup("常用工具", Color.White, new[] { "预览和导出 BOM", "属性批量写入", "大类管理", "打开所在文件夹" },
-                    new Action[] { _addin.OnPartList, _addin.OnPropertyTool, _addin.OnExternalDrawingCommand, _addin.OnOpenDocumentFolder }, 10);
+                AddGroup("批量处理", Color.White, new[] { "预览和导出 BOM", "属性批量写入", "大类管理" },
+                    new Action[] { _addin.OnPartList, _addin.OnPropertyTool, _addin.OnExternalDrawingCommand }, 10);
+                AddGroup("实体操作", Color.FromArgb(231,242,255),
+                    new[] { "一键另存为 STP 到桌面", "打开所在文件夹", "另存虚拟装配体" },
+                    new Action[] { _addin.OnSaveStepToDesktop, _addin.OnOpenDocumentFolder, _addin.OnSaveVirtualAssembly }, 10);
+                AddGroup("3D打印", Color.FromArgb(232,246,233),
+                    new[] { "一键增大孔径", "一键另存为 STP 到桌面" },
+                    new Action[] { () => _addin.EnlargePrintHoles(_printHoleIncrease), _addin.OnSavePrintStepToDesktop },
+                    10, inputRow: CreatePrintHoleInput());
                 AddGroup("工程图", Color.FromArgb(238,230,250), new[] { "板件一键出图", "车铣件出图", "标注助手", "激光切割 DXF", "一键拷贝 p6061", "技术要求" },
                     new Action[] { _addin.OnPlateDrawing, _addin.OnMachiningDrawing, _addin.OnQuickAnnotation, _addin.OnLaserDxf, _addin.OnCopyP6061, _addin.OnTechnicalRequirements }, 7);
-                AddGroup("命名工具", Theme.Canvas, new[] { "下划线转短横线", "撤回命名" },
-                    new Action[] { _addin.OnConvertUnderscoresCommand, _addin.OnMachinedUndoCommand }, 10);
-                AddGroup("日期 / 装配 / 组件", Color.FromArgb(238,230,250),
-                    new[] { "写入当天日期", "写入装配", "写入组件", "另存虚拟装配体" },
-                    new Action[] { _addin.OnMachinedDateCommand, _addin.OnAssemblyNameCommand, _addin.OnComponentNameCommand, _addin.OnSaveVirtualAssembly }, 10);
+                AddGroup("命名工具", Theme.Canvas,
+                    new[] { "下划线转短横线", "撤回命名", "写入当天日期", "写入装配", "写入组件" },
+                    new Action[] { _addin.OnConvertUnderscoresCommand, _addin.OnMachinedUndoCommand,
+                        _addin.OnMachinedDateCommand, _addin.OnAssemblyNameCommand, _addin.OnComponentNameCommand }, 10, headerCount: 2);
                 var labels = new List<string> { "命名规则" };
                 var actions = new List<Action> { _addin.OnPartNamingRule };
                 Append(labels, actions, _addin.BuildMachinedLevel2ButtonList(), "", _addin.OnMachinedLevel2Command);
@@ -88,10 +95,23 @@ namespace MechKit.UI
                 actions.Add(() => execute(index));
             }
         }
-        private void AddGroup(string title, Color color, IList<string> labels, IList<Action> actions, int icon, int headerCount = 0, int prefixCount = 0, int[] separatorRows = null)
+        private Control CreatePrintHoleInput()
+        {
+            var row = new FlowLayoutPanel { AutoSize = true, WrapContents = false, Margin = Padding.Empty };
+            row.Controls.Add(new Label { Text = "孔径增量（mm）", AutoSize = true, Font = Theme.Body,
+                Margin = new Padding(3, 5, 3, 0) });
+            var size = new NumericUpDown { DecimalPlaces = 3, Minimum = 0.001m, Maximum = 1000,
+                Increment = 0.01m, Value = _printHoleIncrease, Width = 70, Font = Theme.Body,
+                Name = "printHoleIncrease" };
+            size.ValueChanged += delegate { _printHoleIncrease = size.Value; };
+            row.Controls.Add(size);
+            return row;
+        }
+
+        private void AddGroup(string title, Color color, IList<string> labels, IList<Action> actions, int icon, int headerCount = 0, int prefixCount = 0, int[] separatorRows = null, Control inputRow = null)
         {
             var section = new TableLayoutPanel { AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Size = Size.Empty, ColumnCount = 1, RowCount = 2, BackColor = color, Padding = new Padding(5), Margin = new Padding(0,0,0,5) };
+                Size = Size.Empty, ColumnCount = 1, RowCount = inputRow == null ? 2 : 3, BackColor = color, Padding = new Padding(5), Margin = new Padding(0,0,0,5) };
             if (!string.IsNullOrEmpty(title)) section.Controls.Add(new Label { Text = title, AutoSize = true, Font = Theme.BodyBold, Margin = new Padding(3,0,3,4) }, 0, 0);
             var bodyCount = labels.Count - headerCount - prefixCount;
             var common = icon == 0;
@@ -149,7 +169,8 @@ namespace MechKit.UI
                     grid.Controls.Add(button, bodyIndex / 4, bodyIndex % 4 + (headerCount > 0 ? 1 : 0) + (prefixCount > 0 ? 1 : 0));
                 }
             }
-            section.Controls.Add(grid, 0, 1);
+            if (inputRow != null) section.Controls.Add(inputRow, 0, 1);
+            section.Controls.Add(grid, 0, inputRow == null ? 1 : 2);
             _groups.Controls.Add(section);
         }
         protected override void Dispose(bool disposing)

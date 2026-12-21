@@ -1628,6 +1628,57 @@ namespace MechKit
             }
         }
 
+        public void OnSaveStepToDesktop()
+        {
+            SaveStepToDesktop(false);
+        }
+
+        public void OnSavePrintStepToDesktop()
+        {
+            SaveStepToDesktop(true);
+        }
+
+        internal void EnlargePrintHoles(decimal increaseMm)
+        {
+            const string title = "3D打印孔径补偿";
+            using (OperationTrace.Begin(title))
+            {
+                try
+                {
+                    var path = PrintHoleCompensation.EnlargeCopy(_swApp, increaseMm, out var count);
+                    var message = string.Format("已在副本中将圆柱孔的直径增加 {0:0.###} mm，共调整 {1} 个孔壁面。\r\n{2}",
+                        increaseMm, count, path);
+                    Log.Info(message);
+                    MessageBox.Show(message, title, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                catch (Exception ex)
+                {
+                    Log.Error("打印孔径补偿失败", ex);
+                    MessageBox.Show(ex.Message, title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+        }
+
+        private void SaveStepToDesktop(bool requirePrintCompensation)
+        {
+            const string title = "一键另存为 STP 到桌面";
+            using (OperationTrace.Begin(title))
+            {
+                try
+                {
+                    var path = ExportService.SaveActiveStepToDesktop(SwUtils.ActiveDoc(_swApp), requirePrintCompensation);
+                    Log.Info("已导出 STP：" + path);
+                    MessageBox.Show("已保存到桌面：\r\n" + path, title,
+                        MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                catch (Exception ex)
+                {
+                    Log.Error("另存 STP 到桌面失败", ex);
+                    MessageBox.Show(ex.Message, title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+        }
+
         public void OnOpenDocumentFolder()
         {
             using (OperationTrace.Begin("MechKitAddin.OnOpenDocumentFolder"))
